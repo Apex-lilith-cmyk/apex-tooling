@@ -4,50 +4,69 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Apex Tooling | Technical Project Management & Precision Tooling</title>
-    <meta name="description" content="Custom precision tooling and engineering management in Shanghai, backed by strict European QA/QC standards.">
+    <meta name="description" content="Independent Technical PM and custom precision tooling in Shanghai, backed by ISO 9001:2015 and ±0.002mm European QA/QC standards.">
+    <!-- Browser Tab Favicon -->
+    <link rel="icon" type="image/png" href="logo-icon.png">
     <!-- Tailwind CSS CDN -->
     <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brand: {
+                            dark: '#0F172A',
+                            blue: '#0284C7',
+                            blueHover: '#0369A1',
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        heading: ['Montserrat', 'Inter', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
     <!-- FontAwesome Icons -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <!-- Google Fonts -->
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- Google Fonts: Montserrat & Inter -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Montserrat:wght@500;600;700;800;900&display=swap" rel="stylesheet">
     <style>
         html { scroll-behavior: smooth; }
         .glass-nav {
-            background: rgba(255, 255, 255, 0.95);
-            backdrop-filter: blur(8px);
+            background: rgba(255, 255, 255, 0.96);
+            backdrop-filter: blur(10px);
         }
     </style>
 </head>
-<body class="font-['Inter'] bg-white text-slate-800 antialiased selection:bg-blue-600 selection:text-white">
+<body class="font-sans bg-white text-slate-800 antialiased selection:bg-[#0284C7] selection:text-white">
 
     <!-- Header / Navbar -->
-    <header class="fixed top-0 left-0 w-full z-50 glass-nav border-b border-slate-200 shadow-sm">
+    <header class="fixed top-0 left-0 w-full z-50 glass-nav border-b border-slate-200/80 shadow-sm">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
-            <a href="#" class="flex items-center space-x-3">
-                <div class="w-10 h-10 bg-blue-600 rounded-lg flex items-center justify-center font-black text-xl text-white shadow">
-                    A
-                </div>
+            <!-- Brand Logo & Wordmark -->
+            <a href="#" class="flex items-center space-x-3.5 group">
+                <img src="logo-icon.png" alt="Apex Tooling Logo" class="h-11 w-auto object-contain transition-transform duration-200 group-hover:scale-105">
                 <div class="flex flex-col">
-                    <span class="font-extrabold text-xl tracking-wider text-slate-900">APEX<span class="text-blue-600">TOOLING</span></span>
-                    <span class="text-[9px] text-slate-500 tracking-widest uppercase -mt-1 font-semibold">Technical PM • Shanghai</span>
+                    <div class="font-heading text-xl tracking-wider leading-none">
+                        <span class="font-extrabold text-[#0F172A]">APEX</span><span class="font-medium text-[#0284C7] ml-0.5">TOOLING</span>
+                    </div>
+                    <span class="text-[9px] text-slate-500 tracking-[0.2em] uppercase mt-1 font-semibold">Technical PM • Shanghai</span>
                 </div>
             </a>
 
-            <nav class="hidden md:flex items-center space-x-7 text-sm font-semibold text-slate-600">
-                <a href="#about" class="hover:text-blue-600 transition">About</a>
-                <a href="#capabilities" class="hover:text-blue-600 transition">Capabilities</a>
-                <a href="#gallery" class="hover:text-blue-600 transition">Works Gallery</a>
-                <a href="#equipment" class="hover:text-blue-600 transition">Equipment & QA</a>
-                <a href="#insights" class="hover:text-blue-600 transition text-blue-600">Technical Insights</a>
+            <nav class="hidden md:flex items-center space-x-8 text-sm font-semibold text-slate-600">
+                <a href="#about" class="hover:text-[#0284C7] transition">About</a>
+                <a href="#capabilities" class="hover:text-[#0284C7] transition">Capabilities</a>
+                <a href="#projects" class="hover:text-[#0284C7] transition">Case Studies</a>
+                <a href="#equipment" class="hover:text-[#0284C7] transition">Equipment & QA</a>
+                <a href="#insights" class="hover:text-[#0284C7] transition text-[#0284C7]">Technical Insights</a>
             </nav>
 
-            <!-- Email & Quote Action Buttons in Header -->
+            <!-- Single Streamlined CTA in Header -->
             <div class="hidden md:flex items-center space-x-3">
-                <a href="mailto:lilith@apex-tooling.com" class="px-4 py-2.5 rounded-lg bg-slate-100 hover:bg-slate-200 text-slate-800 font-bold text-sm border border-slate-300 transition flex items-center">
-                    <i class="fa-solid fa-envelope text-blue-600 mr-2"></i> Email Us
-                </a>
-                <a href="#contact" class="px-5 py-2.5 rounded-lg bg-blue-600 hover:bg-blue-700 text-white font-bold text-sm shadow transition">
+                <a href="#contact" class="px-5 py-2.5 rounded-lg bg-[#0284C7] hover:bg-[#0369A1] text-white font-heading font-bold text-sm shadow-sm transition">
                     Free DFM & Quote
                 </a>
             </div>
@@ -61,37 +80,81 @@
         <div id="mobile-menu" class="hidden md:hidden bg-white border-b border-slate-200 px-4 pt-2 pb-6 space-y-3">
             <a href="#about" class="block text-slate-700 font-semibold py-2">About</a>
             <a href="#capabilities" class="block text-slate-700 font-semibold py-2">Capabilities</a>
-            <a href="#gallery" class="block text-slate-700 font-semibold py-2">Works Gallery</a>
+            <a href="#projects" class="block text-slate-700 font-semibold py-2">Case Studies</a>
             <a href="#equipment" class="block text-slate-700 font-semibold py-2">Equipment & QA</a>
-            <a href="#insights" class="block text-blue-600 font-semibold py-2">Technical Insights</a>
-            <div class="grid grid-cols-2 gap-2 pt-2">
-                <a href="mailto:lilith@apex-tooling.com" class="text-center py-2.5 bg-slate-100 text-slate-800 border border-slate-300 font-bold rounded-lg"><i class="fa-solid fa-envelope text-blue-600 mr-1.5"></i> Email</a>
-                <a href="#contact" class="text-center py-2.5 bg-blue-600 text-white font-bold rounded-lg">Get Quote</a>
+            <a href="#insights" class="block text-[#0284C7] font-semibold py-2">Technical Insights</a>
+            <div class="pt-2">
+                <a href="#contact" class="block text-center py-2.5 bg-[#0284C7] text-white font-heading font-bold rounded-lg">Request Free DFM & Quote</a>
             </div>
         </div>
     </header>
 
     <!-- Hero Banner -->
-    <section class="relative pt-36 pb-20 lg:pt-48 lg:pb-32 bg-slate-900 text-white overflow-hidden" style="background-image: linear-gradient(90deg, rgba(15, 23, 42, 0.95) 0%, rgba(15, 23, 42, 0.8) 60%, rgba(15, 23, 42, 0.5) 100%), url('hero-big.jpg.jfif'); background-size: cover; background-position: center;">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+    <section class="relative pt-36 pb-0 lg:pt-44 bg-[#0F172A] text-white overflow-hidden" style="background-image: linear-gradient(90deg, rgba(15, 23, 42, 0.96) 0%, rgba(15, 23, 42, 0.85) 55%, rgba(15, 23, 42, 0.55) 100%), url('hero-big.jpg.jfif'); background-size: cover; background-position: center;">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 pb-20 lg:pb-24">
             <div class="max-w-3xl">
-                <div class="inline-flex items-center space-x-2 bg-blue-600/30 border border-blue-400/40 text-blue-300 text-xs px-3.5 py-1.5 rounded-full mb-6 font-semibold uppercase tracking-wider">
-                    <span class="w-2 h-2 rounded-full bg-blue-400 animate-pulse"></span>
-                    <span>Your On-the-Ground Technical PM in Shanghai</span>
+                <div class="inline-flex items-center space-x-2.5 bg-[#0284C7]/20 border border-[#0284C7]/40 text-sky-300 text-xs px-4 py-1.5 rounded-full mb-6 font-heading font-bold uppercase tracking-widest">
+                    <span class="w-2 h-2 rounded-full bg-[#0284C7] animate-pulse"></span>
+                    <span>Independent Technical PM & QA • Shanghai</span>
                 </div>
-                <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight leading-tight mb-6 text-white">
-                    Custom Precision Tooling & <span class="text-transparent bg-clip-text bg-gradient-to-r from-blue-400 to-cyan-300">Engineering Management</span>
+                <h1 class="font-heading text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight leading-[1.12] mb-5 text-white">
+                    Engineered to the Micron.<br>
+                    <span class="text-transparent bg-clip-text bg-gradient-to-r from-[#0284C7] to-sky-300">Built for the Demanding.</span>
                 </h1>
-                <p class="text-lg text-slate-300 mb-8 leading-relaxed">
-                    Bridging Western standards with top-tier manufacturing in China. Specializing in high-tolerance export molds and strict European QA/QC supervision.
+                <p class="text-lg sm:text-xl text-slate-300 mb-9 leading-relaxed max-w-2xl font-normal">
+                    Dedicated on-site engineering, supplier auditing, and <strong class="text-white font-semibold">±0.002mm tolerance verification</strong> for European precision tooling and CNC manufacturing projects.
                 </p>
                 <div class="flex flex-col sm:flex-row gap-4">
-                    <a href="#contact" class="inline-flex items-center justify-center px-7 py-3.5 rounded-xl bg-blue-600 hover:bg-blue-500 font-bold text-base shadow-lg transition">
-                        Request Free DFM & Quote <i class="fa-solid fa-arrow-right ml-2"></i>
+                    <a href="#contact" class="inline-flex items-center justify-center px-7 py-4 rounded-xl bg-[#0284C7] hover:bg-[#0369A1] font-heading font-bold text-base text-white shadow-lg shadow-sky-950/50 transition">
+                        Request Free DFM & Quote <i class="fa-solid fa-arrow-right ml-2.5"></i>
                     </a>
-                    <a href="mailto:lilith@apex-tooling.com" class="inline-flex items-center justify-center px-7 py-3.5 rounded-xl bg-slate-800 hover:bg-slate-700 text-white font-bold text-base border border-slate-700 transition">
-                        <i class="fa-solid fa-envelope mr-2 text-blue-400"></i> lilith@apex-tooling.com
+                    <a href="Apex-Tooling-Engineering-Profile.pdf" download class="inline-flex items-center justify-center px-7 py-4 rounded-xl bg-slate-800/80 hover:bg-slate-700/90 text-white font-heading font-bold text-base border border-slate-600/80 backdrop-blur-sm transition">
+                        <i class="fa-solid fa-file-pdf mr-2.5 text-[#0284C7]"></i> Download Engineering Profile
                     </a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Bottom Engineering Trust Bar -->
+        <div class="relative z-10 border-t border-slate-700/70 bg-[#0F172A]/85 backdrop-blur-md">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6">
+                <div class="grid grid-cols-2 lg:grid-cols-4 gap-6 lg:gap-8">
+                    <div class="flex items-start space-x-3.5">
+                        <div class="w-10 h-10 rounded-lg bg-[#0284C7]/15 border border-[#0284C7]/30 flex items-center justify-center text-[#0284C7] shrink-0 mt-0.5">
+                            <i class="fa-solid fa-crosshairs text-lg"></i>
+                        </div>
+                        <div>
+                            <div class="font-heading font-extrabold text-xl sm:text-2xl text-white tracking-tight">±0.002 mm</div>
+                            <div class="text-xs text-slate-400 font-medium mt-0.5">Achievable Tolerance Control</div>
+                        </div>
+                    </div>
+                    <div class="flex items-start space-x-3.5">
+                        <div class="w-10 h-10 rounded-lg bg-[#0284C7]/15 border border-[#0284C7]/30 flex items-center justify-center text-[#0284C7] shrink-0 mt-0.5">
+                            <i class="fa-solid fa-certificate text-lg"></i>
+                        </div>
+                        <div>
+                            <div class="font-heading font-extrabold text-xl sm:text-2xl text-white tracking-tight">ISO 9001:2015</div>
+                            <div class="text-xs text-slate-400 font-medium mt-0.5">Audited Supply Chain & QMS</div>
+                        </div>
+                    </div>
+                    <div class="flex items-start space-x-3.5">
+                        <div class="w-10 h-10 rounded-lg bg-[#0284C7]/15 border border-[#0284C7]/30 flex items-center justify-center text-[#0284C7] shrink-0 mt-0.5">
+                            <i class="fa-solid fa-ruler-combined text-lg"></i>
+                        </div>
+                        <div>
+                            <div class="font-heading font-extrabold text-xl sm:text-2xl text-white tracking-tight">100% CMM</div>
+                            <div class="text-xs text-slate-400 font-medium mt-0.5">Full Dimensional Inspection</div>
+                        </div>
+                    </div>
+                    <div class="flex items-start space-x-3.5">
+                        <div class="w-10 h-10 rounded-lg bg-[#0284C7]/15 border border-[#0284C7]/30 flex items-center justify-center text-[#0284C7] shrink-0 mt-0.5">
+                            <i class="fa-solid fa-shield-halved text-lg"></i>
+                        </div>
+                        <div>
+                            <div class="font-heading font-extrabold text-xl sm:text-2xl text-white tracking-tight">Strict NDA</div>
+                            <div class="text-xs text-slate-400 font-medium mt-0.5">European IP & CAD Protection</div>
+                        </div>
+                    </div>
                 </div>
             </div>
         </div>
@@ -100,23 +163,23 @@
     <!-- About / Value Proposition -->
     <section id="about" class="py-20 bg-slate-50 border-b border-slate-200">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center max-w-3xl">
-            <span class="text-blue-600 font-bold text-sm tracking-wider uppercase">Who We Are</span>
-            <h2 class="text-3xl font-extrabold text-slate-900 mt-2 mb-4">Zero Friction, European Standards, China Efficiency</h2>
-            <p class="text-slate-600 text-base leading-relaxed mb-6">
-                As your independent Technical Project Manager based in Shanghai, we take full control of your tooling and manufacturing projects. Unlike traditional trading companies, we operate directly with a dedicated 2,000㎡ precision manufacturing base.
+            <span class="text-[#0284C7] font-heading font-bold text-xs tracking-widest uppercase">Who We Are</span>
+            <h2 class="font-heading text-3xl font-extrabold text-[#0F172A] mt-2 mb-4">Your Dedicated Technical Eyes & Hands in Shanghai</h2>
+            <p class="text-slate-600 text-base leading-relaxed mb-8">
+                As your independent Technical Project Manager based in Shanghai, we enforce European engineering standards directly on the shop floor. Unlike traditional trading companies, we operate inside a dedicated 2,000㎡ precision manufacturing base with full metrological transparency.
             </p>
             <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 text-xs font-semibold text-slate-700 bg-white p-6 rounded-2xl border border-slate-200 shadow-sm">
                 <div class="flex items-center justify-center space-x-2">
-                    <i class="fa-solid fa-check text-blue-600 text-base"></i>
+                    <i class="fa-solid fa-check text-[#0284C7] text-base"></i>
                     <span>Direct Factory-Floor Access</span>
                 </div>
                 <div class="flex items-center justify-center space-x-2">
-                    <i class="fa-solid fa-check text-blue-600 text-base"></i>
-                    <span>100% CMM Inspection Reports</span>
+                    <i class="fa-solid fa-check text-[#0284C7] text-base"></i>
+                    <span>Traceable CMM & HRC Reports</span>
                 </div>
                 <div class="flex items-center justify-center space-x-2">
-                    <i class="fa-solid fa-check text-blue-600 text-base"></i>
-                    <span>Bilingual Engineering Support</span>
+                    <i class="fa-solid fa-check text-[#0284C7] text-base"></i>
+                    <span>Weekly Engineering Video Audits</span>
                 </div>
             </div>
         </div>
@@ -126,96 +189,96 @@
     <section id="capabilities" class="py-20 bg-white">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="text-center max-w-2xl mx-auto mb-14">
-                <span class="text-blue-600 font-bold text-sm tracking-wider uppercase">Core Services</span>
-                <h2 class="text-3xl font-extrabold text-slate-900 mt-2">What We Deliver</h2>
+                <span class="text-[#0284C7] font-heading font-bold text-xs tracking-widest uppercase">Core Services</span>
+                <h2 class="font-heading text-3xl font-extrabold text-[#0F172A] mt-2">Engineering & Tooling Capabilities</h2>
             </div>
             <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
-                <div class="bg-slate-50 rounded-2xl p-8 border border-slate-200 hover:shadow-md transition">
-                    <div class="w-12 h-12 bg-blue-600 text-white rounded-xl flex items-center justify-center text-xl mb-5 font-bold">01</div>
-                    <h3 class="text-xl font-bold text-slate-900 mb-2">Custom Injection Molds</h3>
-                    <p class="text-slate-600 text-sm leading-relaxed">Export molds built to DME/HASCO standards. Multi-cavity, hot runner systems, and complex slider mechanisms.</p>
+                <div class="bg-slate-50 rounded-2xl p-8 border border-slate-200 hover:border-[#0284C7]/50 hover:shadow-md transition">
+                    <div class="w-12 h-12 bg-[#0F172A] text-white rounded-xl flex items-center justify-center text-lg mb-5 font-heading font-bold">01</div>
+                    <h3 class="font-heading text-xl font-bold text-[#0F172A] mb-2">Custom Injection Molds</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed">Export molds built strictly to DME/HASCO standards. Multi-cavity architectures, hot runner systems, and complex slider mechanisms.</p>
                 </div>
-                <div class="bg-slate-50 rounded-2xl p-8 border border-slate-200 hover:shadow-md transition">
-                    <div class="w-12 h-12 bg-blue-600 text-white rounded-xl flex items-center justify-center text-xl mb-5 font-bold">02</div>
-                    <h3 class="text-xl font-bold text-slate-900 mb-2">Special Molds & Components</h3>
-                    <p class="text-slate-600 text-sm leading-relaxed">High-tolerance industrial components, micro gears, and precision interchangeable mold inserts.</p>
+                <div class="bg-slate-50 rounded-2xl p-8 border border-slate-200 hover:border-[#0284C7]/50 hover:shadow-md transition">
+                    <div class="w-12 h-12 bg-[#0F172A] text-white rounded-xl flex items-center justify-center text-lg mb-5 font-heading font-bold">02</div>
+                    <h3 class="font-heading text-xl font-bold text-[#0F172A] mb-2">Micro-Tolerance Components</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed">High-tolerance industrial components, micro gears, splines, and interchangeable hardened steel mold inserts held to ±0.002mm.</p>
                 </div>
-                <div class="bg-slate-50 rounded-2xl p-8 border border-slate-200 hover:shadow-md transition">
-                    <div class="w-12 h-12 bg-blue-600 text-white rounded-xl flex items-center justify-center text-xl mb-5 font-bold">03</div>
-                    <h3 class="text-xl font-bold text-slate-900 mb-2">Precision Stamping</h3>
-                    <p class="text-slate-600 text-sm leading-relaxed">Progressive stamping dies and custom precision metal parts with certified material reports (HRC).</p>
+                <div class="bg-slate-50 rounded-2xl p-8 border border-slate-200 hover:border-[#0284C7]/50 hover:shadow-md transition">
+                    <div class="w-12 h-12 bg-[#0F172A] text-white rounded-xl flex items-center justify-center text-lg mb-5 font-heading font-bold">03</div>
+                    <h3 class="font-heading text-xl font-bold text-[#0F172A] mb-2">Precision Stamping Dies</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed">Progressive stamping dies and custom precision metal parts backed by certified steel mill certificates and Rockwell hardness (HRC) verification.</p>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- Works Gallery -->
-    <section id="gallery" class="py-20 bg-slate-50 border-t border-slate-200">
+    <!-- Case Studies & Equipment Gallery -->
+    <section id="projects" class="py-20 bg-slate-50 border-t border-slate-200">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="text-center max-w-2xl mx-auto mb-14">
-                <span class="text-blue-600 font-bold text-sm tracking-wider uppercase">Visual Proof</span>
-                <h2 class="text-3xl font-extrabold text-slate-900 mt-2">Equipment & Precision Parts Gallery</h2>
-                <p class="text-slate-600 mt-2 text-sm">Real shots of our advanced machines, inspection lab, and high-tolerance products.</p>
+                <span class="text-[#0284C7] font-heading font-bold text-xs tracking-widest uppercase">Shop-Floor Verification</span>
+                <h2 class="font-heading text-3xl font-extrabold text-[#0F172A] mt-2">Case Studies & Metrology Lab</h2>
+                <p class="text-slate-600 mt-2 text-sm">Real shop-floor documentation of our Japanese/US machining centers, inspection lab, and export tooling projects.</p>
             </div>
             <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
                 <!-- Item 1 -->
-                <div class="bg-white rounded-2xl overflow-hidden border border-slate-200 shadow-sm">
+                <div class="bg-white rounded-2xl overflow-hidden border border-slate-200 shadow-sm hover:shadow-md transition">
                     <div class="h-48 bg-slate-200 overflow-hidden">
                         <img src="eq-sodick.png" alt="Sodick Wire EDM" class="w-full h-full object-cover hover:scale-105 transition duration-300" onerror="this.onerror=null; this.src='data:image/svg+xml;utf8,<svg xmlns=\'http://www.w3.org/2000/svg\' width=\'100%\' height=\'100%\' viewBox=\'0 0 24 24\' fill=\'%2394a3b8\'><rect width=\'24\' height=\'24\' fill=\'%23e2e8f0\'/><text x=\'50%\' y=\'50%\' dominant-baseline=\'middle\' text-anchor=\'middle\' font-family=\'sans-serif\' font-size=\'3px\' fill=\'%2364748b\'>eq-sodick.png</text></svg>';">
                     </div>
                     <div class="p-5">
-                        <h4 class="font-bold text-slate-900">Sodick Wire EDM</h4>
-                        <p class="text-xs text-slate-500 mt-1">High precision contour cutting.</p>
+                        <h4 class="font-heading font-bold text-[#0F172A]">Sodick Wire EDM</h4>
+                        <p class="text-xs text-slate-500 mt-1">Slow-feed contour cutting held to ±0.002mm.</p>
                     </div>
                 </div>
                 <!-- Item 2 -->
-                <div class="bg-white rounded-2xl overflow-hidden border border-slate-200 shadow-sm">
+                <div class="bg-white rounded-2xl overflow-hidden border border-slate-200 shadow-sm hover:shadow-md transition">
                     <div class="h-48 bg-slate-200 overflow-hidden">
                         <img src="eq-cmm.png" alt="CMM Inspection" class="w-full h-full object-cover hover:scale-105 transition duration-300" onerror="this.onerror=null; this.src='data:image/svg+xml;utf8,<svg xmlns=\'http://www.w3.org/2000/svg\' width=\'100%\' height=\'100%\' viewBox=\'0 0 24 24\' fill=\'%2394a3b8\'><rect width=\'24\' height=\'24\' fill=\'%23e2e8f0\'/><text x=\'50%\' y=\'50%\' dominant-baseline=\'middle\' text-anchor=\'middle\' font-family=\'sans-serif\' font-size=\'3px\' fill=\'%2364748b\'>eq-cmm.png</text></svg>';">
                     </div>
                     <div class="p-5">
-                        <h4 class="font-bold text-slate-900">CMM Inspection</h4>
-                        <p class="text-xs text-slate-500 mt-1">100% critical dimension verification.</p>
+                        <h4 class="font-heading font-bold text-[#0F172A]">CMM 3D Metrology</h4>
+                        <p class="text-xs text-slate-500 mt-1">100% critical dimension FAI verification.</p>
                     </div>
                 </div>
                 <!-- Item 3 -->
-                <div class="bg-white rounded-2xl overflow-hidden border border-slate-200 shadow-sm">
+                <div class="bg-white rounded-2xl overflow-hidden border border-slate-200 shadow-sm hover:shadow-md transition">
                     <div class="h-48 bg-slate-200 overflow-hidden">
                         <img src="eq-cnc.png" alt="CNC Milling" class="w-full h-full object-cover hover:scale-105 transition duration-300" onerror="this.onerror=null; this.src='data:image/svg+xml;utf8,<svg xmlns=\'http://www.w3.org/2000/svg\' width=\'100%\' height=\'100%\' viewBox=\'0 0 24 24\' fill=\'%2394a3b8\'><rect width=\'24\' height=\'24\' fill=\'%23e2e8f0\'/><text x=\'50%\' y=\'50%\' dominant-baseline=\'middle\' text-anchor=\'middle\' font-family=\'sans-serif\' font-size=\'3px\' fill=\'%2364748b\'>eq-cnc.png</text></svg>';">
                     </div>
                     <div class="p-5">
-                        <h4 class="font-bold text-slate-900">HAAS CNC Milling</h4>
-                        <p class="text-xs text-slate-500 mt-1">Advanced 3D mold cavity milling.</p>
+                        <h4 class="font-heading font-bold text-[#0F172A]">HAAS CNC Milling</h4>
+                        <p class="text-xs text-slate-500 mt-1">High-speed 3D mold cavity & core milling.</p>
                     </div>
                 </div>
                 <!-- Item 4 -->
-                <div class="bg-white rounded-2xl overflow-hidden border border-slate-200 shadow-sm">
+                <div class="bg-white rounded-2xl overflow-hidden border border-slate-200 shadow-sm hover:shadow-md transition">
                     <div class="h-48 bg-slate-200 overflow-hidden">
                         <img src="part-gears.png" alt="Precision Gears" class="w-full h-full object-cover hover:scale-105 transition duration-300" onerror="this.onerror=null; this.src='data:image/svg+xml;utf8,<svg xmlns=\'http://www.w3.org/2000/svg\' width=\'100%\' height=\'100%\' viewBox=\'0 0 24 24\' fill=\'%2394a3b8\'><rect width=\'24\' height=\'24\' fill=\'%23e2e8f0\'/><text x=\'50%\' y=\'50%\' dominant-baseline=\'middle\' text-anchor=\'middle\' font-family=\'sans-serif\' font-size=\'3px\' fill=\'%2364748b\'>part-gears.png</text></svg>';">
                     </div>
                     <div class="p-5">
-                        <h4 class="font-bold text-slate-900">Precision Gears & Splines</h4>
-                        <p class="text-xs text-slate-500 mt-1">High-tolerance micro mechanical parts.</p>
+                        <h4 class="font-heading font-bold text-[#0F172A]">Precision Gears & Splines</h4>
+                        <p class="text-xs text-slate-500 mt-1">High-tolerance micro mechanical transmission parts.</p>
                     </div>
                 </div>
                 <!-- Item 5 -->
-                <div class="bg-white rounded-2xl overflow-hidden border border-slate-200 shadow-sm">
+                <div class="bg-white rounded-2xl overflow-hidden border border-slate-200 shadow-sm hover:shadow-md transition">
                     <div class="h-48 bg-slate-200 overflow-hidden">
                         <img src="part-mold.png" alt="Precision Molds" class="w-full h-full object-cover hover:scale-105 transition duration-300" onerror="this.onerror=null; this.src='data:image/svg+xml;utf8,<svg xmlns=\'http://www.w3.org/2000/svg\' width=\'100%\' height=\'100%\' viewBox=\'0 0 24 24\' fill=\'%2394a3b8\'><rect width=\'24\' height=\'24\' fill=\'%23e2e8f0\'/><text x=\'50%\' y=\'50%\' dominant-baseline=\'middle\' text-anchor=\'middle\' font-family=\'sans-serif\' font-size=\'3px\' fill=\'%2364748b\'>part-mold.png</text></svg>';">
                     </div>
                     <div class="p-5">
-                        <h4 class="font-bold text-slate-900">Custom Export Molds</h4>
-                        <p class="text-xs text-slate-500 mt-1">Multi-stage precision tooling bases.</p>
+                        <h4 class="font-heading font-bold text-[#0F172A]">Custom Export Molds</h4>
+                        <p class="text-xs text-slate-500 mt-1">DME/HASCO compliant multi-stage tooling bases.</p>
                     </div>
                 </div>
                 <!-- Item 6 -->
-                <div class="bg-white rounded-2xl overflow-hidden border border-slate-200 shadow-sm">
+                <div class="bg-white rounded-2xl overflow-hidden border border-slate-200 shadow-sm hover:shadow-md transition">
                     <div class="h-48 bg-slate-200 overflow-hidden">
                         <img src="part-inserts.png" alt="Mold Inserts" class="w-full h-full object-cover hover:scale-105 transition duration-300" onerror="this.onerror=null; this.src='data:image/svg+xml;utf8,<svg xmlns=\'http://www.w3.org/2000/svg\' width=\'100%\' height=\'100%\' viewBox=\'0 0 24 24\' fill=\'%2394a3b8\'><rect width=\'24\' height=\'24\' fill=\'%23e2e8f0\'/><text x=\'50%\' y=\'50%\' dominant-baseline=\'middle\' text-anchor=\'middle\' font-family=\'sans-serif\' font-size=\'3px\' fill=\'%2364748b\'>part-inserts.png</text></svg>';">
                     </div>
                     <div class="p-5">
-                        <h4 class="font-bold text-slate-900">Interchangeable Inserts</h4>
-                        <p class="text-xs text-slate-500 mt-1">Mirror finish steel mold components.</p>
+                        <h4 class="font-heading font-bold text-[#0F172A]">Interchangeable Inserts</h4>
+                        <p class="text-xs text-slate-500 mt-1">Mirror-finish hardened steel mold components.</p>
                     </div>
                 </div>
             </div>
@@ -223,26 +286,26 @@
     </section>
 
     <!-- Equipment & QA Specs -->
-    <section id="equipment" class="py-20 bg-slate-900 text-white">
+    <section id="equipment" class="py-20 bg-[#0F172A] text-white">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="text-center max-w-2xl mx-auto mb-14">
-                <span class="text-blue-400 font-bold text-sm tracking-wider uppercase">Facility & Quality</span>
-                <h2 class="text-3xl font-extrabold text-white mt-2">Japanese/US Machinery & ISO 9001:2015</h2>
+                <span class="text-[#0284C7] font-heading font-bold text-xs tracking-widest uppercase">Facility & Quality</span>
+                <h2 class="font-heading text-3xl font-extrabold text-white mt-2">Japanese/US Machinery & ISO 9001:2015</h2>
             </div>
             <div class="grid grid-cols-1 md:grid-cols-2 gap-8 text-sm">
-                <div class="bg-slate-800/80 rounded-2xl p-8 border border-slate-700">
-                    <h3 class="text-lg font-bold text-blue-400 mb-4"><i class="fa-solid fa-microchip mr-2"></i> Core Machining Equipment</h3>
+                <div class="bg-slate-800/60 rounded-2xl p-8 border border-slate-700/80">
+                    <h3 class="font-heading text-lg font-bold text-[#0284C7] mb-4"><i class="fa-solid fa-microchip mr-2"></i> Core Machining Equipment</h3>
                     <ul class="space-y-3 text-slate-300">
-                        <li class="flex justify-between border-b border-slate-700 pb-2"><span>Sodick & Mitsubishi Wire EDM</span><span class="text-white font-semibold">±0.002mm</span></li>
-                        <li class="flex justify-between border-b border-slate-700 pb-2"><span>HAAS CNC Milling Centers (US)</span><span class="text-white font-semibold">High Precision</span></li>
+                        <li class="flex justify-between border-b border-slate-700/80 pb-2"><span>Sodick & Mitsubishi Wire EDM</span><span class="text-white font-semibold">±0.002mm</span></li>
+                        <li class="flex justify-between border-b border-slate-700/80 pb-2"><span>HAAS CNC Milling Centers (US)</span><span class="text-white font-semibold">High Precision</span></li>
                         <li class="flex justify-between"><span>Mitsubishi Spark Erosion EDM</span><span class="text-white font-semibold">Mirror Finish</span></li>
                     </ul>
                 </div>
-                <div class="bg-slate-800/80 rounded-2xl p-8 border border-slate-700">
-                    <h3 class="text-lg font-bold text-blue-400 mb-4"><i class="fa-solid fa-ruler-combined mr-2"></i> Quality Assurance & Inspection</h3>
+                <div class="bg-slate-800/60 rounded-2xl p-8 border border-slate-700/80">
+                    <h3 class="font-heading text-lg font-bold text-[#0284C7] mb-4"><i class="fa-solid fa-ruler-combined mr-2"></i> Quality Assurance & Inspection</h3>
                     <ul class="space-y-3 text-slate-300">
-                        <li class="flex justify-between border-b border-slate-700 pb-2"><span>CMM 3D Coordinate Inspection</span><span class="text-white font-semibold">100% Full Check</span></li>
-                        <li class="flex justify-between border-b border-slate-700 pb-2"><span>Toolmaker's Microscopes & Projectors</span><span class="text-white font-semibold">Micro Analysis</span></li>
+                        <li class="flex justify-between border-b border-slate-700/80 pb-2"><span>CMM 3D Coordinate Inspection</span><span class="text-white font-semibold">100% Full Check</span></li>
+                        <li class="flex justify-between border-b border-slate-700/80 pb-2"><span>Toolmaker's Microscopes & Projectors</span><span class="text-white font-semibold">Micro Analysis</span></li>
                         <li class="flex justify-between"><span>Quality Management System</span><span class="text-white font-semibold">ISO 9001:2015</span></li>
                     </ul>
                 </div>
@@ -254,19 +317,19 @@
     <section id="insights" class="py-20 bg-white border-b border-slate-200">
         <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="text-center max-w-2xl mx-auto mb-12">
-                <span class="text-blue-600 font-bold text-sm tracking-wider uppercase">Engineering Notes & Insights</span>
-                <h2 class="text-3xl font-extrabold text-slate-900 mt-2">Technical Whitepapers & DFM Guides</h2>
+                <span class="text-[#0284C7] font-heading font-bold text-xs tracking-widest uppercase">Engineering Notes & Insights</span>
+                <h2 class="font-heading text-3xl font-extrabold text-[#0F172A] mt-2">Technical Whitepapers & DFM Guides</h2>
                 <p class="text-slate-600 mt-2 text-sm">Practical engineering insights from our Shanghai tooling & quality control desk.</p>
             </div>
 
             <!-- Featured Article Card -->
             <article class="bg-slate-50 rounded-3xl p-8 sm:p-10 border border-slate-200 shadow-sm">
-                <div class="flex items-center space-x-3 text-xs font-semibold text-blue-600 uppercase tracking-wider mb-3">
+                <div class="flex items-center space-x-3 text-xs font-heading font-bold text-[#0284C7] uppercase tracking-wider mb-3">
                     <span><i class="fa-solid fa-file-lines mr-1.5"></i> DFM & Tolerance Control</span>
                     <span>•</span>
                     <span class="text-slate-500">4 Min Read</span>
                 </div>
-                <h3 class="text-2xl sm:text-3xl font-extrabold text-slate-900 mb-4 leading-snug">
+                <h3 class="font-heading text-2xl sm:text-3xl font-extrabold text-[#0F172A] mb-4 leading-snug">
                     Eliminating T1 Trial Risks: How Early DFM, Moldflow & ±0.002mm Wire EDM Safeguard European Tooling Standards
                 </h3>
                 <p class="text-slate-600 text-sm sm:text-base leading-relaxed mb-6">
@@ -276,32 +339,32 @@
                 <!-- Expandable Full Article Content -->
                 <div id="article-content" class="hidden space-y-5 text-slate-700 text-sm sm:text-base leading-relaxed border-t border-slate-200 pt-6 mt-6">
                     <div>
-                        <h4 class="font-bold text-slate-900 text-lg mb-2">1. Pre-Steel DFM & Moldflow Simulation</h4>
+                        <h4 class="font-heading font-bold text-[#0F172A] text-lg mb-2">1. Pre-Steel DFM & Moldflow Simulation</h4>
                         <p>
                             Before approving 2D/3D tool designs, our engineering team runs full filling, cooling, and warpage simulations. For complex geometries—such as thin-walled automotive connectors or high-precision gear housings—identifying weld-line locations and optimizing gate placement early prevents costly steel welding modifications after T1 sampling. We strictly enforce DME/HASCO export standards so spare components remain interchangeable globally.
                         </p>
                     </div>
                     <div>
-                        <h4 class="font-bold text-slate-900 text-lg mb-2">2. Micron-Level Machining: Japanese Sodick EDM vs. Conventional Milling</h4>
+                        <h4 class="font-heading font-bold text-[#0F172A] text-lg mb-2">2. Micron-Level Machining: Japanese Sodick EDM vs. Conventional Milling</h4>
                         <p>
                             Standard CNC milling leaves subtle tool marks and thermal stress on hardened tool steels (such as H13, S136, or NAK80). For critical shut-off surfaces, micro-spline profiles, and interchangeable core inserts, we utilize Japanese <strong>Sodick AD360LS slow-feed Wire EDM</strong> and mirror-finish spark erosion. Holding tolerances down to <strong>±0.002mm</strong> ensures zero flash during high-speed production runs and seamless assembly fit.
                         </p>
                     </div>
                     <div>
-                        <h4 class="font-bold text-slate-900 text-lg mb-2">3. Zero-Guesswork Verification with 100% CMM Reporting</h4>
+                        <h4 class="font-heading font-bold text-[#0F172A] text-lg mb-2">3. Zero-Guesswork Verification with 100% CMM Reporting</h4>
                         <p>
                             Visual checks are never enough for export tooling. Every critical insert and T1 sample batch undergoes full 3D Coordinate Measuring Machine (CMM) mapping alongside Rockwell Hardness (HRC) verification. Our European partners receive complete, traceable inspection dossiers and high-definition T1 trial videos prior to final sign-off and export crating.
                         </p>
                     </div>
-                    <div class="bg-blue-50 border border-blue-200 rounded-2xl p-5 mt-6">
-                        <p class="text-sm text-blue-900 font-medium">
-                            <strong>Have a challenging 3D CAD file?</strong> Send your STEP or IGES files to <a href="mailto:lilith@apex-tooling.com" class="underline font-bold">lilith@apex-tooling.com</a> for a complimentary, NDA-protected DFM feasibility review within 24 hours.
+                    <div class="bg-sky-50 border border-sky-200 rounded-2xl p-5 mt-6">
+                        <p class="text-sm text-slate-800 font-medium">
+                            <strong>Have a challenging 3D CAD file?</strong> Send your STEP or IGES files to <a href="mailto:lilith@apex-tooling.com" class="text-[#0284C7] underline font-bold">lilith@apex-tooling.com</a> for a complimentary, NDA-protected DFM feasibility review within 24 hours.
                         </p>
                     </div>
                 </div>
 
                 <!-- Read More / Collapse Toggle Button -->
-                <button id="toggle-article-btn" class="mt-2 inline-flex items-center text-blue-600 hover:text-blue-800 font-bold text-sm transition focus:outline-none">
+                <button id="toggle-article-btn" class="mt-2 inline-flex items-center text-[#0284C7] hover:text-[#0369A1] font-heading font-bold text-sm transition focus:outline-none">
                     <span id="toggle-article-text">Read Full Technical Breakdown</span>
                     <i id="toggle-article-icon" class="fa-solid fa-chevron-down ml-2 text-xs transition-transform"></i>
                 </button>
@@ -314,20 +377,20 @@
         <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="bg-white text-slate-900 rounded-3xl p-8 sm:p-12 shadow-xl border border-slate-200">
                 <div class="text-center max-w-xl mx-auto mb-8">
-                    <h3 class="text-3xl font-extrabold mb-2">Request a Free DFM & Quote</h3>
+                    <h3 class="font-heading text-3xl font-extrabold text-[#0F172A] mb-2">Request a Free DFM & Quote</h3>
                     <p class="text-sm text-slate-600">Send your 2D/3D CAD drawings directly via email or the engineering desk form below.</p>
                 </div>
 
                 <!-- Direct Email Button -->
                 <div class="mb-8">
-                    <a href="mailto:lilith@apex-tooling.com" class="flex items-center justify-center py-4 px-6 rounded-xl bg-blue-50 hover:bg-blue-100 text-blue-700 font-bold text-sm sm:text-base border border-blue-200 transition">
+                    <a href="mailto:lilith@apex-tooling.com" class="flex items-center justify-center py-4 px-6 rounded-xl bg-sky-50 hover:bg-sky-100 text-[#0284C7] font-heading font-bold text-sm sm:text-base border border-sky-200 transition">
                         <i class="fa-solid fa-envelope text-lg mr-2.5"></i> Direct Engineering Desk Email: lilith@apex-tooling.com
                     </a>
                 </div>
 
                 <!-- NDA & Terms Guarantee -->
                 <div class="mb-6 p-4 bg-slate-50 rounded-xl border border-slate-200 text-xs text-slate-600 leading-relaxed">
-                    <span class="font-bold text-slate-900"><i class="fa-solid fa-shield-halved text-blue-600 mr-1.5"></i> Secure & Confidential:</span> All CAD files (STEP, IGES, X_T) are treated with strict confidentiality. Mutual NDAs are available upon request.
+                    <span class="font-bold text-[#0F172A]"><i class="fa-solid fa-shield-halved text-[#0284C7] mr-1.5"></i> Secure & Confidential:</span> All CAD files (STEP, IGES, X_T) are treated with strict confidentiality. Mutual NDAs are available upon request.
                 </div>
 
                 <div class="relative flex py-2 items-center mb-6">
@@ -340,18 +403,18 @@
                     <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
                         <div>
                             <label class="block text-xs font-bold text-slate-700 uppercase mb-1">Your Name</label>
-                            <input type="text" name="name" required placeholder="John Smith" class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:outline-none focus:ring-2 focus:ring-blue-600 text-sm">
+                            <input type="text" name="name" required placeholder="John Smith" class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:outline-none focus:ring-2 focus:ring-[#0284C7] text-sm">
                         </div>
                         <div>
                             <label class="block text-xs font-bold text-slate-700 uppercase mb-1">Company Email</label>
-                            <input type="email" name="email" required placeholder="john@company.com" class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:outline-none focus:ring-2 focus:ring-blue-600 text-sm">
+                            <input type="email" name="email" required placeholder="john@company.com" class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:outline-none focus:ring-2 focus:ring-[#0284C7] text-sm">
                         </div>
                     </div>
                     <div>
                         <label class="block text-xs font-bold text-slate-700 uppercase mb-1">Project Details / Requirements</label>
-                        <textarea name="message" rows="4" required placeholder="Material, tolerance, expected timeline..." class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:outline-none focus:ring-2 focus:ring-blue-600 text-sm"></textarea>
+                        <textarea name="message" rows="4" required placeholder="Material, tolerance, expected timeline..." class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:outline-none focus:ring-2 focus:ring-[#0284C7] text-sm"></textarea>
                     </div>
-                    <button type="submit" class="w-full py-4 bg-blue-600 hover:bg-blue-700 text-white font-extrabold rounded-xl shadow-lg transition text-base">
+                    <button type="submit" class="w-full py-4 bg-[#0284C7] hover:bg-[#0369A1] text-white font-heading font-extrabold rounded-xl shadow-lg transition text-base">
                         Submit Inquiry (24h Reply)
                     </button>
                 </form>
@@ -360,7 +423,7 @@
     </section>
 
     <!-- Footer -->
-    <footer class="bg-slate-950 text-slate-500 py-8 text-xs text-center border-t border-slate-800">
+    <footer class="bg-[#0F172A] text-slate-400 py-8 text-xs text-center border-t border-slate-800">
         &copy; 2026 Apex Tooling (www.apex-tooling.com). All rights reserved.
     </footer>
 

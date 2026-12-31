@@ -75,87 +75,86 @@
             Where Mold Schedules Quietly Erode Dimensions
         </h1>
         <p class="text-lg text-slate-600 leading-relaxed mb-8">
-            When mold lead times are compressed, the first thing to slip is rarely the quoted T1 date—it is the engineering verification gates before steel is cut. In setups where commercial commitments and shop-floor sign-off sit under one roof, schedule pressure often turns datum freezes, steel certificates, heat-treat HRC verification, and pre-trial CMM inspection into informal checkboxes. Once cavities or die stations are hardened, correcting those gaps means weld repairs, wire EDM rework, or scrapped inserts.
+            When a tooling schedule gets squeezed, the T1 date usually stays on the spreadsheet—what quietly moves is the pre-cut check. On jobs where sales commitments and shop-floor sign-off sit under one roof, teams often let DFM lock-ins, steel certs, or pre-trial CMM checks slide until after sampling. Once the steel is hardened, you're back to laser welding, re-cutting electrodes, or eating a new insert.
         </p>
 
         <figure class="mb-10">
             <img src="../part-mold.png" alt="Progressive stamping die assembly and precision tooling plate reference" class="w-full rounded-2xl border border-slate-200 object-cover">
             <figcaption class="text-xs text-slate-500 mt-2">
-                Progressive stamping die assembly — datum alignment and hardened insert tolerances must be locked before strip trials.
+                Progressive stamping die assembly — datum alignment and hardened insert tolerances need to be settled before strip trials.
             </figcaption>
         </figure>
 
         <div class="space-y-8 text-slate-700 leading-relaxed">
             <section class="space-y-4">
-                <h2 class="font-heading text-2xl font-bold text-[#0F172A]">1. Why Pre-Cut DFM &amp; Datum Checks Slip Under Schedule Pressure</h2>
+                <h2 class="font-heading text-2xl font-bold text-[#0F172A]">1. Why Pre-Cut DFM &amp; Datum Checks Slip First</h2>
                 <p>
-                    For European buyers sourcing custom injection molds or progressive stamping dies from a China tooling partner, early schedule compression rarely removes CNC roughing hours. Instead, it compresses the window between PO release and steel procurement—the exact phase where drawing ambiguities should be resolved.
+                    For European buyers ordering injection molds or progressive stamping dies from China, shaving two weeks off the quote rarely cuts CNC roughing hours. Most of the time it eats the buffer between PO and steel order—right when drawing gaps should get flushed out.
                 </p>
                 <p>
-                    When rough machining starts before functional datums (A/B/C) and parting-line allowances are formally signed off, toolmakers default to shop-convenient setups rather than assembly-critical geometry:
+                    If roughing starts before functional datums (A/B/C) and parting lines are pinned down, shops fall back on whatever setup is fastest on the floor:
                 </p>
                 <ul class="list-disc pl-6 space-y-2">
-                    <li><strong>Injection Molds:</strong> Unverified shrinkage compensation across glass-filled resins, unapproved gate locations, or late ejector-pin adjustments introduce warpage and sink marks that cannot be tuned out with molding parameters alone.</li>
-                    <li><strong>Progressive Stamping Dies:</strong> Unfrozen pilot-hole datums, springback compensation assumptions, or unverified strip-layout clearances cause cumulative pitch drift across stations that only surfaces during full-speed coil trials.</li>
+                    <li><strong>Injection molds:</strong> Glass-filled shrinkage guesses, unapproved gates, or late ejector tweaks show up as warpage and sink that molding parameters can't rescue.</li>
+                    <li><strong>Progressive dies:</strong> Loose pilot datums, springback assumptions, or unverified strip clearances build up pitch error across stations that only shows up once coil runs speed up.</li>
                 </ul>
             </section>
 
             <section class="space-y-4">
-                <h2 class="font-heading text-2xl font-bold text-[#0F172A]">2. Heat-Treat HRC Targets and CMM Inspection Scope</h2>
+                <h2 class="font-heading text-2xl font-bold text-[#0F172A]">2. HRC Logs and CMM Checks Before T1</h2>
                 <p>
-                    When a combined factory-trading operation prioritizes hitting a calendar milestone over independent quality gates, material verification and dimensional metrology are frequently deferred until after T1 sampling.
+                    When hitting a calendar date matters more than independent sign-off, material verification and cavity checks are the easiest things to push to "after T1."
                 </p>
                 <p>
-                    In practice, skipping intermediate verification creates two compounding risks:
+                    Without mill certs and post-quench hardness logs—say, checking whether H13/1.2344 or S136 cores actually landed in 48–52 HRC, or D2/SKD11 punches sat around 58–61 HRC without warping—inserts can move during tempering or wear out early. Same story with CMM: judging steel solely from a few T1 shots blurs whether a miss came from press setup or cut geometry.
                 </p>
-                <ul class="list-disc pl-6 space-y-2">
-                    <li><strong>Unverified Steel Grade &amp; Hardness Window:</strong> Without mill certificates and post-vacuum heat-treat hardness logs (for example, confirming H13/1.2344 or S136 cores sit within specified 48–52 HRC windows, or D2/SKD11 stamping punches hit 58–61 HRC without excessive distortion), inserts either wear prematurely or distort during tempering.</li>
-                    <li><strong>Sample-Only Metrology vs. Cavity Steel Verification:</strong> Relying solely on a handful of T1 molded or stamped samples masks whether dimensional error comes from process settings (pack pressure, cushion, press tonnage) or actual steel geometry drift. Without pre-assembly CMM reports on critical core, cavity, and die-plate features, root-cause analysis at T1 turns into guesswork.</li>
-                </ul>
+                <p class="text-sm text-slate-600 bg-slate-50 border-l-4 border-[#0284C7] px-4 py-3 rounded-r-lg">
+                    Shop-floor note: always double-check ejector pin holes, cooling line clearances, and any steel-grade substitutions in writing before final finish work—it saves awkward arguments at T1.
+                </p>
             </section>
 
             <section class="space-y-4">
-                <h2 class="font-heading text-2xl font-bold text-[#0F172A]">3. Critical Verification Gates Before Cutting Steel</h2>
+                <h2 class="font-heading text-2xl font-bold text-[#0F172A]">3. What to Lock Before Cutting Steel</h2>
                 <p>
-                    Separating commercial delivery pressure from engineering sign-off requires enforcing hard stop-gates before irreversible machining or heat treatment begins:
+                    Keeping commercial pressure off the engineering desk mostly comes down to holding a few plain check-ins before irreversible work starts:
                 </p>
 
                 <div class="overflow-x-auto border border-slate-200 rounded-xl my-4">
                     <table class="w-full text-left border-collapse text-sm">
                         <thead class="bg-slate-50 border-b border-slate-200 text-[#0F172A] font-heading">
                             <tr>
-                                <th class="py-3 px-4 font-bold">Verification Gate</th>
-                                <th class="py-3 px-4 font-bold">Mandatory Sign-Off Evidence</th>
-                                <th class="py-3 px-4 font-bold">Cost of Deferring to T1</th>
+                                <th class="py-3 px-4 font-bold">Stage</th>
+                                <th class="py-3 px-4 font-bold">Sign-Off Doc</th>
+                                <th class="py-3 px-4 font-bold">What Happens If Skipped</th>
                             </tr>
                         </thead>
                         <tbody class="divide-y divide-slate-200">
                             <tr>
-                                <td class="py-3 px-4 font-semibold text-[#0F172A]">Pre-Steel DFM &amp; Datum Freeze</td>
-                                <td class="py-3 px-4">Signed DFM report, GD&amp;T datum scheme, parting line, gate/strip layout</td>
-                                <td class="py-3 px-4">Structural steel re-cuts, parting-line mismatch, delayed T1</td>
+                                <td class="py-3 px-4 font-semibold text-[#0F172A]">Pre-Steel DFM &amp; Datums</td>
+                                <td class="py-3 px-4">Approved DFM, A/B/C datums, parting line, gate/strip layout</td>
+                                <td class="py-3 px-4">Re-cutting pockets, parting mismatch, late T1</td>
                             </tr>
                             <tr>
-                                <td class="py-3 px-4 font-semibold text-[#0F172A]">Steel &amp; Heat-Treat Audit</td>
-                                <td class="py-3 px-4">Mill material certs + batch HRC test readings before finish EDM/grinding</td>
-                                <td class="py-3 px-4">Hardness distortion, insert cracking, premature wear in production</td>
+                                <td class="py-3 px-4 font-semibold text-[#0F172A]">Steel &amp; HRC Check</td>
+                                <td class="py-3 px-4">Mill certs + batch HRC readings before finish EDM/grinding</td>
+                                <td class="py-3 px-4">Temper distortion, cracked inserts, early wear</td>
                             </tr>
                             <tr>
-                                <td class="py-3 px-4 font-semibold text-[#0F172A]">Pre-T1 Steel CMM Check</td>
-                                <td class="py-3 px-4">CMM report on critical cavity/core/punch features against 3D CAD</td>
-                                <td class="py-3 px-4">Laser weld repairs, re-burn electrodes, ambiguous T1 root cause</td>
+                                <td class="py-3 px-4 font-semibold text-[#0F172A]">Pre-T1 Steel CMM</td>
+                                <td class="py-3 px-4">CMM check on key cavities, cores, and punches vs. CAD</td>
+                                <td class="py-3 px-4">Weld repairs, extra electrodes, guessing at T1</td>
                             </tr>
                             <tr>
-                                <td class="py-3 px-4 font-semibold text-[#0F172A]">T1 Trial &amp; FAI Package</td>
-                                <td class="py-3 px-4">Recorded molding/press parameter sheet + full dimensional FAI report</td>
-                                <td class="py-3 px-4">Unrepeatable T1 samples, endless T2/T3 loop iterations</td>
+                                <td class="py-3 px-4 font-semibold text-[#0F172A]">T1 &amp; FAI Handover</td>
+                                <td class="py-3 px-4">Press/molding sheet + dimensional FAI report</td>
+                                <td class="py-3 px-4">Drifting T1 parts, extra T2/T3 loops</td>
                             </tr>
                         </tbody>
                     </table>
                 </div>
 
                 <p>
-                    For European engineering and procurement teams, having a client-side technical PM enforce these gates on the ground ensures that schedule compromises are surfaced transparently before steel is cut—protecting both T1 readiness and long-term Cpk stability.
+                    Having a client-side technical PM sit on those checks in China doesn't magically shorten physics, but it surfaces schedule trade-offs early enough for your team to decide.
                 </p>
             </section>
         </div>
@@ -168,7 +167,7 @@
                 </div>
                 <h3 class="font-heading text-lg font-bold text-[#0F172A]">Laura Pu</h3>
                 <p class="text-sm text-slate-600 mt-1">
-                    Client-Side Technical Project Manager supporting European industrial buyers with China tooling execution, pre-cut DFM audits, supplier quality verification, and T1/FAI sign-offs.
+                    Client-side technical PM working with European buyers on China tooling, pre-cut DFM checks, supplier audits, and T1/FAI sign-offs.
                 </p>
             </div>
             <div class="shrink-0">
@@ -179,14 +178,20 @@
             </div>
         </aside>
 
-        <!-- Clean On-Site CTA (No Exposed Email) -->
+        <!-- Clean On-Site CTA + WhatsApp Quick Chat -->
         <div class="mt-6 p-6 rounded-2xl bg-sky-50 border border-sky-200 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
             <p class="text-sm text-slate-800 font-medium">
                 Preparing a new injection mold or progressive die RFQ? Share your STEP/IGES package and target tolerances for an independent pre-cut DFM check.
             </p>
-            <a href="../index.html?topic=pre-cut-dfm&ref=mold-schedules#contact" class="shrink-0 inline-flex items-center justify-center px-4 py-2.5 rounded-lg bg-[#0284C7] text-white text-sm font-semibold hover:bg-[#0369A1] transition">
-                Submit Project Package
-            </a>
+            <div class="flex flex-col sm:flex-row gap-3 shrink-0">
+                <a href="../index.html?topic=pre-cut-dfm&ref=mold-schedules#contact" class="inline-flex items-center justify-center px-4 py-2.5 rounded-lg bg-[#0284C7] text-white text-sm font-semibold hover:bg-[#0369A1] transition">
+                    Submit Project Package
+                </a>
+                <a href="https://wa.me/YOUR_WHATSAPP_NUMBER?text=Hi%20Laura%2C%20I%20read%20your%20note%20on%20mold%20schedules%20and%20would%20like%20to%20discuss%20a%20pre-cut%20DFM%20check." target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-lg bg-[#16A34A] text-white text-sm font-semibold hover:bg-[#15803D] transition">
+                    <i class="fa-brands fa-whatsapp text-base"></i>
+                    <span>Chat on WhatsApp</span>
+                </a>
+            </div>
         </div>
     </main>
 </body>

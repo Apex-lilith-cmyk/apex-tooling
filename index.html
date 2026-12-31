@@ -539,6 +539,47 @@
                 if (iconEl) iconEl.style.transform = isHidden ? 'rotate(180deg)' : 'rotate(0deg)';
             });
         });
+
+        // Query Parameter Prefill & Referral Tracking for #contact Form
+        (function () {
+            const params = new URLSearchParams(window.location.search);
+            const topic = (params.get('topic') || '').trim();
+            const ref = (params.get('ref') || '').trim();
+            const form = document.querySelector('#contact form');
+            const messageEl = form ? form.querySelector('textarea[name="message"]') : null;
+
+            if (!form || !messageEl) return;
+
+            if (ref) {
+                let hiddenRef = form.querySelector('input[name="referral_page"]');
+                if (!hiddenRef) {
+                    hiddenRef = document.createElement('input');
+                    hiddenRef.type = 'hidden';
+                    hiddenRef.name = 'referral_page';
+                    form.appendChild(hiddenRef);
+                }
+                hiddenRef.value = ref;
+            }
+
+            if (topic) {
+                let hiddenTopic = form.querySelector('input[name="inquiry_topic"]');
+                if (!hiddenTopic) {
+                    hiddenTopic = document.createElement('input');
+                    hiddenTopic.type = 'hidden';
+                    hiddenTopic.name = 'inquiry_topic';
+                    form.appendChild(hiddenTopic);
+                }
+                hiddenTopic.value = topic;
+            }
+
+            if (!messageEl.value.trim()) {
+                if (topic === 'pre-cut-dfm') {
+                    messageEl.value = 'Requesting pre-cut DFM / T1 verification review (referred from Technical Note: Where Mold Schedules Quietly Erode Dimensions).\n\nPart / Tooling type:\nTarget steel & HRC:\nKey tolerances / CAD notes:';
+                } else if (topic === 'dfm') {
+                    messageEl.value = 'Requesting CAD feasibility & DFM review.\n\nBatch size / Tooling scope:\nSteel & HRC targets:\nCritical tolerances:';
+                }
+            }
+        })();
     </script>
 </body>
 </html>
